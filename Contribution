@@ -1,0 +1,9 @@
+# My Contributions to PageFlow
+
+- Implemented new alerts for:
+  - Stock updates
+  - Price changes
+  - Book deletions
+- Added autocomplete search with debounce function
+- Improved search results to remove duplicates
+- Added clear search functionality
